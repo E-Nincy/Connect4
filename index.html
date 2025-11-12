@@ -1,15 +1,38 @@
 <!DOCTYPE html>
 <html lang="en">
-	<head>
-		<meta charset="UTF-8" />
-		<title>Connect 4 Project</title>
-		<link rel="stylesheet" href="style.css" />
-	</head>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Connect 4 Extended</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Intro screen -->
+    <div id="intro">
+      <h1>Connect 4</h1>
+      <label>Board size:</label>
+      <input id="boardSizeInput" type="number" min="4" max="20" value="10" />
+      <button id="startBtn">Start Game</button>
+    </div>
 
-	<body>
-    <div id="title">Connect 4 Project</div>
-    <div id="subtitle">Build your own version of the classic game!</div>
-	</body>
+    <!-- Game area -->
+    <main id="root" style="display: none">
+      <div id="scoreboard">
+        Black: <span id="score1">0</span> |
+        Red: <span id="score2">0</span> |
+        Moves: <span id="moveCount">0</span>
+      </div>
 
-	<script src="script.js"></script>
+      <div id="boardContainer"></div>
+
+      <div id="controls">
+        <button id="undoBtn">Undo</button>
+        <button id="resetBtn">Reset</button>
+      </div>
+    </main>
+
+    <script src="src/d.js"></script>
+    <script src="src/board.js"></script>
+    <script src="src/render_board.js"></script>
+    <script src="src/index.js"></script>
+  </body>
 </html>
